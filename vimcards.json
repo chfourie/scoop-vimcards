@@ -1,0 +1,22 @@
+{
+    "version": "0.1.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/chfourie/vimcards/releases/download/v0.1.1/vimcards_0.1.1_windows_amd64.zip",
+            "bin": [
+                "vimcards.exe"
+            ],
+            "hash": "399ec9590b7b8d756f3d184642384dc0fc09bbd54558065a591d39b19d68dcc5"
+        },
+        "arm64": {
+            "url": "https://github.com/chfourie/vimcards/releases/download/v0.1.1/vimcards_0.1.1_windows_arm64.zip",
+            "bin": [
+                "vimcards.exe"
+            ],
+            "hash": "e757b3ad9594b6c921fb9952a94c13503cad3b646964d681d0cfc51df4dbea1d"
+        }
+    },
+    "homepage": "https://github.com/chfourie/vimcards",
+    "license": "MIT",
+    "description": "A flashcard drill tool for learning Vim \u0026 Neovim keys."
+}
