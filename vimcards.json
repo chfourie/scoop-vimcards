@@ -1,19 +1,19 @@
 {
-    "version": "0.2.1",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chfourie/vimcards/releases/download/v0.2.1/vimcards_0.2.1_windows_amd64.zip",
+            "url": "https://github.com/chfourie/vimcards/releases/download/v0.3.0/vimcards_0.3.0_windows_amd64.zip",
             "bin": [
                 "vimcards.exe"
             ],
-            "hash": "8b81a63d6b5d1eae6653d4e188fbe35dbb8a443cf9db8aa17447b3b8aeb3b554"
+            "hash": "8e2e7ce665f461a15554f7bf3adce1ffa3a2938d6a48da8aaa0229d5c1fdc7f2"
         },
         "arm64": {
-            "url": "https://github.com/chfourie/vimcards/releases/download/v0.2.1/vimcards_0.2.1_windows_arm64.zip",
+            "url": "https://github.com/chfourie/vimcards/releases/download/v0.3.0/vimcards_0.3.0_windows_arm64.zip",
             "bin": [
                 "vimcards.exe"
             ],
-            "hash": "04217f0366f18ca02e369e19df6e05d34ba7163214a865dd75266c2ce6d6a5ae"
+            "hash": "387e8d30503554ec339fd6227b7ba60f4cd2ab95a79d8b631ad0acaf38446cf0"
         }
     },
     "homepage": "https://github.com/chfourie/vimcards",
